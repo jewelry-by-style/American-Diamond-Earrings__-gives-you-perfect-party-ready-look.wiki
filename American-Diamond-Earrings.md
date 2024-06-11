@@ -1,0 +1,2 @@
+gives yourself party ready look without apply much makeup on face these stunning collection of [American Diamond Earrings](https://www.jewelrybystyle.com/products/american-diamond-earrings), Buy stylish AD earrings from wide collection online at Jewelry By Style,  crafted with copper and brass metals, adorned with polki semi-precious stones and small zircon white stones shine gives your face natural shine.
+
